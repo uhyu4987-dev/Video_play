@@ -1,0 +1,6 @@
+{
+  "name": "Video Streamer",
+  "description": "Stream movies and videos, manage them easily with an interactive admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
